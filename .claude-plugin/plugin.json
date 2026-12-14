@@ -1,0 +1,25 @@
+{
+  "name": "master-anything",
+  "displayName": "Master Anything",
+  "version": "1.0.0",
+  "description": "Become a god-level expert on any technical topic: sharpens your request, forges a topic-specific expert mentor, researches the latest official sources, and builds a study page with a deep-dive, topic map, MCQs, flashcards, recall and confusion matrices, plus an optional study schedule with morning check-ins and night check-outs.",
+  "author": {
+    "name": "Shriram Narayanasamy"
+  },
+  "keywords": [
+    "learning",
+    "study",
+    "interview-prep",
+    "certification",
+    "flashcards",
+    "mcq",
+    "spaced-repetition",
+    "aws",
+    "java",
+    "system-design"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/Shriram0522/master-anything",
+  "repository": "https://github.com/Shriram0522/master-anything",
+  "icon": "./.claude-plugin/icon.png"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "shriram0522-skills",
+  "owner": {
+    "name": "Shriram Narayanasamy",
+    "url": "https://github.com/Shriram0522"
+  },
+  "metadata": {
+    "description": "Learning and interview-prep skills for Claude by Shriram Narayanasamy."
+  },
+  "plugins": [
+    {
+      "name": "master-anything",
+      "source": "./",
+      "description": "Become a god-level expert on any technical topic: expert mentor persona, fresh research, deep-dive, MCQs, flashcards, recall and confusion matrices, and an optional study schedule.",
+      "category": "learning"
+    }
+  ]
+}
