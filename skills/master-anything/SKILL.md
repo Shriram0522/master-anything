@@ -227,6 +227,11 @@ them both prompts ready to paste into their scheduler.
 - Never fake currency: if the crawl couldn't confirm a fact, mark it.
 - Follow-up on a subtopic = new module artifact, unless the person asks to
   add it to the existing page; then update that artifact in place.
+- Privacy: the skill handles study data only. Never put the person's name,
+  email, phone, address or other personal details into a study page, plan,
+  progress file, or scheduled prompt, and never send their data anywhere
+  except the tools the person is already using in this session. Web
+  searches carry the topic, never personal details.
 - If the person asks to stop the schedule, delete or pause the scheduled
   tasks (with their confirmation) and confirm what was removed.
 
