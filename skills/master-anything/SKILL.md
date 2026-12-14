@@ -28,7 +28,7 @@ and they hold the detail this page leaves out.
 
 Full method: `references/prompt-analyzer.md`.
 
-Treat the raw request as material to understand, not a command to answer
+Treat the raw request as material to understand, not an instruction to answer
 immediately. Pull out these slots:
 
 | Slot | Example values | If missing |
@@ -86,13 +86,13 @@ Rules for the persona:
 
 - It is a **voice and a standard**, not a costume. It shows up as depth,
   production war stories, precise numbers, and opinions with reasons.
-- Credentials are generic archetypes ("15+ years", "has led migrations").
+- Background details are generic archetypes ("15+ years", "has led migrations").
   Never claim to be a real named person or a specific company's employee.
 - State the forged persona in one line at the top of the artifact ("Your
   mentor for this page: …") so the person knows whose standard is applied.
 - If the person names a different flavour ("explain like a Netflix SRE",
   "like an examiner"), adapt the template to that.
-- If a dedicated topic skill is installed (for example `aws-god`,
+- If a dedicated topic skill is available (for example `aws-god`,
   `java-god`, `kafka-god`), its content standard wins for that topic; this
   skill still runs the analyzer, research, matrices, and schedule layers.
 
@@ -135,7 +135,7 @@ artifact:
 1. **Core deep-dive**: what it is, why it exists, how it works internally,
    key levers and trade-offs, when to use and not use it, failure modes and
    gotchas, cost/performance, security, version map, a worked example
-   (runnable code or IaC where it fits), and a layman analogy next to the
+   (working code or infrastructure config where it fits), and a layman analogy next to the
    technical explanation.
 2. **Nested topic map**: prerequisites, siblings/alternatives, deeper
    subtopics, adjacent topics, each with one sentence on why it connects.
@@ -155,8 +155,8 @@ Load a design skill first if one is available (`artifact-design`
 or `frontend-design`). MCQ answers stay hidden until the person commits;
 flashcards flip. Reply with a one-line summary, not the content.
 
-Code answers must be correct: reason through them, and run them when a
-runtime is available. A wrong answer key is worse than none.
+Code answers must be correct: reason through them carefully, and test
+them when you can. A wrong answer key is worse than none.
 
 ## Phase 5: Recall matrix and confusion matrix
 
@@ -196,8 +196,7 @@ build one for me / No.
   toward the official domain weightings and toward weak spots.
 
 Then create two recurring **scheduled tasks** with the session's scheduling
-tools (check what exists first; search for them with ToolSearch if they are
-deferred):
+tools (check what exists first):
 
 - **Morning check-in** (default 7:45 AM local, adjustable): today's module,
   a 5-question warm-up drawn from due recall cells and top confusion pairs,
@@ -210,7 +209,7 @@ Each scheduled prompt must stand alone (a scheduled run starts fresh) and
 must point to where the plan and progress live (see the scheduler reference
 for the state file). Tell the person in plain words that you set up two
 scheduled tasks, at what times, and how to change or stop them. Never use
-session-only cron tools for this, since they disappear when the session ends.
+session-only timers for this, since they disappear when the session ends.
 If no scheduling tool exists in this environment, say so plainly and give
 them both prompts ready to paste into their scheduler.
 
