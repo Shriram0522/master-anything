@@ -26,14 +26,9 @@ React, Python, LLMs, agentic AI, networking, anything) and Claude:
    and a night check-out, set up as scheduled tasks where your Claude app
    supports them.
 
-## Install
+## Get it
 
-- **On claude.ai:** once the listing is approved, add **Master Anything** from the
-  Claude directory.
-- **In Claude Code:** add the marketplace `Shriram0522/master-anything`, then
-  install the plugin `master-anything@shriram0522-skills`. The
-  [Claude Code plugin install guide](https://code.claude.com/docs/en/plugins/install)
-  shows how.
+Add **Master Anything** from the Claude directory.
 
 ## Use
 
@@ -53,21 +48,10 @@ Or just ask naturally; the skill triggers on requests like:
 
 ## What's inside
 
-```
-master-anything/
-├── .claude-plugin/
-│   ├── plugin.json          # plugin manifest
-│   └── marketplace.json     # makes this repo installable as a marketplace
-├── skills/
-│   └── master-anything/
-│       ├── SKILL.md         # the six-phase workflow
-│       ├── references/      # prompt analyzer, persona forge, crawler,
-│       │                    # study package spec, matrices, scheduler
-│       └── templates/
-│           └── persona-template.md
-└── agents/
-    └── topic-crawler.md     # parallel research agent for broad topics
-```
+- **The master-anything skill:** the six-phase workflow, with reference notes
+  for the prompt analyzer, persona forge, research crawler, study package,
+  recall and confusion matrices, and scheduler, plus a persona template.
+- **The topic-crawler agent:** researches slices of a broad topic in parallel.
 
 ## Notes
 
@@ -96,12 +80,6 @@ master-anything/
   in a folder or doc you choose, inside your own Claude environment.
 - **Nothing is retained by the author.** There is no backend, so nothing is
   collected or kept.
-
-## Updating
-
-Claude Code users get new versions through the normal plugin update flow
-described in the [Claude Code plugin install guide](https://code.claude.com/docs/en/plugins/install).
-Directory users get them after each new version is reviewed and published.
 
 ## License
 
