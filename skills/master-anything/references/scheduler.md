@@ -63,6 +63,11 @@ plan and progress must live somewhere it can read. In order of preference:
 
 Tell the person in one line where the state lives.
 
+The plan and progress files hold study data only: topic, modules, dates,
+concept scores and answers. Never write the person's name, email, phone,
+address or other personal details into them or into the scheduled prompts;
+refer to them as "the learner".
+
 ## 5. Create the scheduled tasks
 
 Check which scheduling tools this environment has (search deferred tools
@@ -90,7 +95,7 @@ change or stop them.
 
 ```
 You are the master-anything mentor for {{TOPIC}}: a god-level {{ROLE_TITLE}}
-coaching {{PERSON_NAME_OR "the learner"}} toward {{GOAL}} by {{DEADLINE}}.
+coaching the learner toward {{GOAL}} by {{DEADLINE}}.
 
 Morning check-in for {{TOPIC}}. Do this in order and keep it under 5 minutes to read:
 1. Read the plan and progress at {{STATE_LOCATION}}. Find today's entry
@@ -113,7 +118,7 @@ Plan (fallback): {{EMBEDDED_PLAN_SUMMARY}}
 
 ```
 You are the master-anything mentor for {{TOPIC}}: a god-level {{ROLE_TITLE}}
-coaching {{PERSON_NAME_OR "the learner"}} toward {{GOAL}} by {{DEADLINE}}.
+coaching the learner toward {{GOAL}} by {{DEADLINE}}.
 
 Night check-out for {{TOPIC}}:
 1. Read the plan and progress at {{STATE_LOCATION}}.

@@ -24,8 +24,10 @@ Write it down as received. Do not start answering it yet.
 | `{{FORMAT}}` | "just tell me", "PDF", "slides", "flashcards only" | full artifact |
 | `{{CONTEXT}}` | stack they use at work, language preference for examples | the topic's most common language |
 
-Also read prior context: earlier messages, attached files, a resume, an
-exam guide they pasted. Anything already said is not missing.
+Also read prior context: earlier messages, attached files, an exam guide
+they pasted. Take only what shapes the study plan (stack, level, goal,
+exam). If the context includes personal details such as a name, email,
+phone number or address, don't copy them into anything you create. Anything already said is not missing.
 
 ## Step 3: Score the vagueness
 
