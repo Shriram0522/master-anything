@@ -28,25 +28,12 @@ React, Python, LLMs, agentic AI, networking, anything) and Claude:
 
 ## Install
 
-### Claude Code
-
-```bash
-claude plugin marketplace add Shriram0522/master-anything
-claude plugin install master-anything@shriram0522-skills
-```
-
-Or in one step from inside a session:
-
-```
-/plugin install master-anything --marketplace Shriram0522/master-anything
-```
-
-### Try it without installing
-
-```bash
-git clone https://github.com/Shriram0522/master-anything.git
-claude --plugin-dir ./master-anything
-```
+- **On claude.ai:** once the listing is approved, add **Master Anything** from the
+  Claude directory.
+- **In Claude Code:** add the marketplace `Shriram0522/master-anything`, then
+  install the plugin `master-anything@shriram0522-skills`. The
+  [Claude Code plugin install guide](https://code.claude.com/docs/en/plugins/install)
+  shows how.
 
 ## Use
 
@@ -97,9 +84,9 @@ master-anything/
 
 ## Updating
 
-```bash
-claude plugin update master-anything@shriram0522-skills
-```
+Claude Code users get new versions through the normal plugin update flow
+described in the [Claude Code plugin install guide](https://code.claude.com/docs/en/plugins/install).
+Directory users get them after each new version is reviewed and published.
 
 ## License
 

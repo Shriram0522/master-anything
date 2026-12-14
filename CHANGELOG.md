@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.1 — 2026-12-14
+
+- README: replaced shell install commands with links to the official install
+  guide, to clear the directory's download-and-execute scan finding.
+
 ## 1.0.0 — 2026-12-14
 
 First public release.
