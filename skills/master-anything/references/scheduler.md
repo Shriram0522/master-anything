@@ -52,9 +52,8 @@ A scheduled run starts fresh with no memory of this conversation, so the
 plan and progress must live somewhere it can read. In order of preference:
 
 1. A connected folder or project directory:
-   `.master-anything/{{topic-slug}}/plan.md` and
-   `.master-anything/{{topic-slug}}/progress.json` (the export format from
-   `recall-and-confusion.md`).
+   a `master-anything/{{topic-slug}}/` folder holding a plan file and a
+   progress file (the export format from `recall-and-confusion.md`).
 2. A doc or sheet in the person's connected storage (Google Drive, Notion,
    or the platform's own doc/sheet artifacts), whose link goes in the prompt.
 3. If nothing is writable: put the full plan inside the scheduled prompt
@@ -70,11 +69,9 @@ refer to them as "the learner".
 
 ## 5. Create the scheduled tasks
 
-Check which scheduling tools this environment has (search deferred tools
-for "schedule" or "trigger" if needed). Use the durable scheduled-task
-tool: in Claude apps these are "scheduled tasks"; in Claude Code use the
-scheduled/remote task feature (for example `/schedule`) if present.
-**Never** use session-only cron tools for this: they vanish when the
+Check which scheduling tools this environment has. Use the durable
+scheduled-task feature (in Claude apps these are "scheduled tasks") if
+present. **Never** use session-only timers for this: they vanish when the
 session ends and the person won't know.
 
 Create two recurring tasks, named:

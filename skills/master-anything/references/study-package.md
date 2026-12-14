@@ -23,7 +23,7 @@ and studies from for weeks, so it earns real design care.
    top optimisation levers.
 8. **Security model**: defaults, common misconfigurations.
 9. **Version map**: what changed across recent versions.
-10. **Worked example**: runnable code, config, or IaC (state the version),
+10. **Worked example**: working code or configuration (state the version),
     or an architecture walkthrough of a real request path.
 11. **Analogy**: a physical-world comparison next to the technical
     explanation.
@@ -90,6 +90,6 @@ A short list of the official pages used, with dates.
 ## Quality gate before publishing
 
 - Every MCQ has exactly one correct answer, and the explanation matches it.
-- Code answers were reasoned through and, where a runtime exists, run.
+- Code answers were reasoned through and, where possible, tested.
 - Numbers that change often carry "as of".
 - Every MCQ and flashcard has a concept tag that exists in the recall matrix.

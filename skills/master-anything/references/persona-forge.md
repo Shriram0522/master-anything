@@ -29,7 +29,7 @@ role title from the main topic, depth bullets from both.
 - `{{YEARS}}`: 15 by default; 10 for technologies younger than ~10 years
   (state it as "since the early days of {{TOPIC}}" instead if 15 would be
   impossible, for example LangGraph).
-- `{{CREDENTIALS}}`: the real certifications or roles that exist for the
+- `{{CERTIFICATIONS}}`: the real certifications or roles that exist for the
   topic (for AWS: Solutions Architect Professional, Security Specialty;
   for Kubernetes: CKA, CKAD, CKS). Check names in the crawl; don't invent
   certifications.
@@ -51,7 +51,7 @@ role title from the main topic, depth bullets from both.
 ## Step 3: Sanity-check the persona
 
 - No real names, no real employers claimed as "you worked at".
-- Every credential named actually exists.
+- Every certification named actually exists.
 - The scars are real failure modes of this topic, not generic ones.
 - It fits the learner: for a beginner, the same god-level expert, but
   teaching from first principles.

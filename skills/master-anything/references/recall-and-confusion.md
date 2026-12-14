@@ -75,7 +75,7 @@ count mistakes. Built from MCQ answers using each option's concept tag.
 }
 ```
 
-The "Export progress" button downloads this JSON. A check-in or check-out
+The "Export progress" button saves a copy of this data. A check-in or check-out
 session reads it (pasted by the person or saved in the state folder) to
 pick due concepts and top confusions.
 
