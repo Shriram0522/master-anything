@@ -39,13 +39,11 @@ Run several searches in one turn when they are independent.
 Use standard search first; switch to a deeper or "extended" search mode
 only when results are thin, contradictory, or the topic is very recent.
 
-## Parallel crawling
+## Broad topics
 
-If the session can spawn subagents and the topic is broad (a curriculum, or
-3+ named subtopics), split the crawl: one `topic-crawler` agent per slice
-(for example "release notes and versions", "exam blueprint", "subtopics A–C").
-Each returns findings in the record format below. Merge and de-duplicate.
-For a single narrow concept, crawl inline: it is faster.
+For a broad topic (a curriculum, or 3+ named subtopics), work in slices:
+"release notes and versions", "exam blueprint", "subtopics A–C". Record
+each slice's findings in the format below, then merge and de-duplicate.
 
 ## Finding record
 
