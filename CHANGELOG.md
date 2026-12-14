@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 — 2026-12-14
+
+- Privacy: the skill no longer reads resumes or writes the learner's name
+  into scheduled prompts; added a standing privacy rule and a README
+  "Privacy and data handling" section.
+
 ## 1.0.1 — 2026-12-14
 
 - README: replaced shell install commands with links to the official install

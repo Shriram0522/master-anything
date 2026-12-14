@@ -82,6 +82,21 @@ master-anything/
 - Personas are archetypes ("15+ years, has run X at scale"), never real
   people or claims of employment at real companies.
 
+## Privacy and data handling
+
+- **No personal data.** The plugin doesn't ask for, read or store names,
+  emails, phone numbers or addresses, and it tells Claude not to copy such
+  details into anything it creates.
+- **No outside services.** The plugin has no server, connector or hooks of
+  its own and sends nothing to its author. Research uses Claude's built-in
+  web search and fetch, and the search queries carry only the study topic.
+- **Where study data lives.** Quiz answers and flashcard grades are saved in
+  your own browser's local storage on the study page. If you set up a
+  schedule, the plan and progress (topic, modules, dates, concept scores) go
+  in a folder or doc you choose, inside your own Claude environment.
+- **Nothing is retained by the author.** There is no backend, so nothing is
+  collected or kept.
+
 ## Updating
 
 Claude Code users get new versions through the normal plugin update flow
