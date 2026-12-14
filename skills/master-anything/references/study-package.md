@@ -65,13 +65,13 @@ A short list of the official pages used, with dates.
 
 ## Page behaviour
 
-- One self-contained HTML file: markup, styles, and script together.
+- One self-contained HTML file: markup, styles and behaviour together.
 - Persistent navigation (sidebar or tabs) across sections.
 - Code blocks readable, horizontally scrollable inside their own box.
 - Works on a phone.
 - State (answers, self-grades) in browser storage under the key
-  `master-anything:{{topic-slug}}`, with every read and write wrapped in
-  try/catch, and an in-memory fallback. Include an "Export progress (JSON)"
+  `master-anything:{{topic-slug}}`, guarded so the page keeps working
+  (in memory) if storage is unavailable. Include an "Export progress (JSON)"
   button so the person, or a check-out session, can carry progress forward,
   and an "Import" button to restore it.
 - Multi-topic requests: one anchored section per topic in the deep-dive,
@@ -79,8 +79,9 @@ A short list of the official pages used, with dates.
 
 ## Publishing
 
-- Use the Artifact tool when the environment has one (hand-built HTML, not
-  a typed doc). Otherwise write `{{topic-slug}}.html` and send the file.
+- Publish as an artifact when the app supports artifacts (a hand-built
+  HTML page, not a typed doc). Otherwise save one HTML file named after
+  the topic and share it.
 - Load a design skill first if available (`artifact-design`,
   `frontend-design`).
 - Reply with one line on what the page contains. Don't restate content.

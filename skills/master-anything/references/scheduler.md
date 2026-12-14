@@ -82,7 +82,7 @@ If the deadline is known, set them to end after the deadline (or tell the
 person the end date and that they can stop them anytime).
 
 If no scheduling tool exists, say so plainly and give both prompts below,
-filled in, ready to paste into whatever scheduler they use.
+filled in, ready to copy into whatever reminder or scheduling app they use.
 
 Confirm in plain words: two scheduled tasks, their times and time zone,
 whether runs will ask for approval (per the tool's result), and how to

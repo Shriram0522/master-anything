@@ -1,6 +1,6 @@
 # Master Anything
 
-A Claude plugin that turns any technical topic into a mastery track.
+A Claude skill that turns any technical topic into a mastery track.
 
 Name a topic (AWS, Java, Spring Boot, Kafka, Kubernetes, system design, SQL,
 React, Python, LLMs, agentic AI, networking, anything) and Claude:
@@ -23,12 +23,9 @@ React, Python, LLMs, agentic AI, networking, anything) and Claude:
    - a **confusion matrix** (look-alike concepts and your own live mix-ups)
    - a "What's new" panel with dated sources
 5. **Offers a study schedule**: a day-by-day plan with a morning check-in
-   and a night check-out, as scheduled tasks where your Claude app
-   supports them.
+   and a night check-out, where your Claude app supports scheduled tasks.
 
-## Use
-
-Ask naturally; the skill responds to requests like:
+## Example requests
 
 - "Master AWS VPC for SAA-C03"
 - "Teach me Java virtual threads in depth"
@@ -36,39 +33,28 @@ Ask naturally; the skill responds to requests like:
 - "Make me an expert in LangGraph"
 - "Study plan for system design, interview in 3 weeks"
 
-## What's inside
+## Good to know
 
-- **The master-anything skill:** the six-phase workflow, with reference notes
-  for the prompt analyzer, persona forge, research crawler, study package,
-  recall and confusion matrices, and scheduler, plus a persona template.
-
-## Notes
-
-- The study page is a self-contained HTML file. In Claude apps with
-  artifacts it is published as an artifact; in Claude Code it is written to
-  your working directory.
-- Progress (MCQ answers, flashcard grades) is kept in your browser's local
-  storage. Use **Export progress** to carry it into a check-out session.
-- Scheduled check-ins need a durable scheduling feature in your Claude
-  environment. Where none exists, the skill gives you the two prompts to
-  paste into any scheduler.
+- The study page is a single, self-contained web page you can keep and
+  reopen.
+- Your quiz answers and flashcard grades stay on that page in your own
+  browser. The page can save them to a file so a later check-in can pick
+  up where you left off.
 - Personas are archetypes ("15+ years, has run X at scale"), never real
   people or claims of employment at real companies.
 
-## Privacy and data handling
+## Privacy
 
-- **No personal data.** The plugin doesn't ask for, read or store names,
+- **No personal data.** The skill doesn't ask for, read or store names,
   emails, phone numbers or addresses, and it tells Claude not to copy such
   details into anything it creates.
-- **No outside services.** The plugin has no server, connector or hooks of
-  its own and sends nothing to its author. Research uses Claude's built-in
-  web search and fetch, and the search queries carry only the study topic.
-- **Where study data lives.** Quiz answers and flashcard grades are saved in
-  your own browser's local storage on the study page. If you choose a
-  schedule, the plan and progress (topic, modules, dates, concept scores) go
-  in a folder or doc you choose, inside your own Claude environment.
-- **Nothing is retained by the author.** There is no backend, so nothing is
-  collected or kept.
+- **Nothing leaves your Claude session.** The skill has no backend of its
+  own and sends nothing to its author. Research uses Claude's built-in web
+  search, and searches carry only the study topic.
+- **Where study data lives.** Quiz answers and flashcard grades stay on the
+  study page in your browser. If you choose a schedule, the plan and
+  progress (topic, modules, dates, concept scores) go in a folder or doc
+  you choose.
 
 ## License
 

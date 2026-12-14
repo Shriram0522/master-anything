@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5 — 2026-12-14
+
+- README: rewritten as a plain description of what the skill does, with no
+  setup steps or tool names.
+- Skill notes: described app features in plain words instead of naming
+  specific tools.
+
 ## 1.0.4 — 2026-12-14
 
 - Research now runs in the main conversation; removed the separate research

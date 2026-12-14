@@ -48,7 +48,8 @@ Typical 2s:
 ## Step 4: Ask (only when needed)
 
 - At most three questions in one round. Offer 2–4 likely answers each plus
-  a "you decide" option. Use AskUserQuestion when available.
+  a "you decide" option. Use the app's multiple-choice question feature
+  when there is one.
 - Always fold the schedule question into the same round when you are
   asking anything (see `scheduler.md`).
 - After the answers, do not ask again. Fill anything still unanswered with
@@ -68,7 +69,7 @@ Question templates:
 
 ## Step 5: Show the mastery brief
 
-Before the first tool call of the build, show:
+Before you start building, show:
 
 ```
 Mastery brief: {{one or two sentences: topic, goal, level, scope, deliverables}}
