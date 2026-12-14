@@ -23,22 +23,12 @@ React, Python, LLMs, agentic AI, networking, anything) and Claude:
    - a **confusion matrix** (look-alike concepts and your own live mix-ups)
    - a "What's new" panel with dated sources
 5. **Offers a study schedule**: a day-by-day plan with a morning check-in
-   and a night check-out, set up as scheduled tasks where your Claude app
+   and a night check-out, as scheduled tasks where your Claude app
    supports them.
-
-## Get it
-
-Add **Master Anything** from the Claude directory.
 
 ## Use
 
-Invoke it directly:
-
-```
-/master-anything:master-anything Kafka consumer groups for a senior interview
-```
-
-Or just ask naturally; the skill triggers on requests like:
+Ask naturally; the skill responds to requests like:
 
 - "Master AWS VPC for SAA-C03"
 - "Teach me Java virtual threads in depth"
@@ -51,7 +41,6 @@ Or just ask naturally; the skill triggers on requests like:
 - **The master-anything skill:** the six-phase workflow, with reference notes
   for the prompt analyzer, persona forge, research crawler, study package,
   recall and confusion matrices, and scheduler, plus a persona template.
-- **The topic-crawler agent:** researches slices of a broad topic in parallel.
 
 ## Notes
 
@@ -75,7 +64,7 @@ Or just ask naturally; the skill triggers on requests like:
   its own and sends nothing to its author. Research uses Claude's built-in
   web search and fetch, and the search queries carry only the study topic.
 - **Where study data lives.** Quiz answers and flashcard grades are saved in
-  your own browser's local storage on the study page. If you set up a
+  your own browser's local storage on the study page. If you choose a
   schedule, the plan and progress (topic, modules, dates, concept scores) go
   in a folder or doc you choose, inside your own Claude environment.
 - **Nothing is retained by the author.** There is no backend, so nothing is

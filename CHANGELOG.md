@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.4 — 2026-12-14
+
+- Research now runs in the main conversation; removed the separate research
+  helper.
+- README: trimmed to a description of what the plugin does.
+
 ## 1.0.3 — 2026-12-14
 
 - Reworded the README and skill notes for the directory's text review.
@@ -22,5 +28,4 @@ First public release.
   study package (deep-dive, topic map, MCQs, flashcards), recall and
   confusion matrices, and an optional study schedule with morning check-in
   and night check-out.
-- `topic-crawler` agent for parallel research on broad topics.
 - Packaged as a Claude plugin.
